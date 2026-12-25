@@ -1,7 +1,7 @@
 {
-  "name": "nbsoffline-agent",
-  "version": "1.0.0",
-  "description": "Frida agent written in TypeScript",
+  "name": "ruby-rey-offline-agent",
+  "version": "0.1.0",
+  "description": "Ruby & Rey Offline Frida agent; v70 port in progress",
   "private": true,
   "main": "src/index.ts",
   "scripts": {
