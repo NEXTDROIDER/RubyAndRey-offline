@@ -6,7 +6,8 @@
   "main": "src/index.ts",
   "scripts": {
     "prepare": "npm run build",
-    "build": "node esbuild.config.js"
+    "build": "node esbuild.config.js",
+    "check:v70": "node scripts/check-v70-readiness.mjs"
   },
   "devDependencies": {
     "@types/frida-gum": "^18.3.1",
