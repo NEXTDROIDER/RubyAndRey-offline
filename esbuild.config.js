@@ -9,6 +9,15 @@ args.forEach(arg => {
 })
 
 const gmv = argMap.gmv
+ 
+// v70 is blocked until its Android arm64 metadata is independently verified.
+// This prevents accidental reuse of offsets from another game version.
+if (gmv === "70") {
+  console.error("[Ruby & Rey] v70 Android arm64 is a porting scaffold, not a runnable target yet.");
+  console.error("[Ruby & Rey] Run npm run check:v70; do not substitute v64 offsets.");
+  process.exit(2);
+}
+
 let devicePath = argMap.device === "android" ? "android/arm64" : "ios"
 
 esbuild.build({
