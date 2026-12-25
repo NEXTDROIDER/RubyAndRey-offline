@@ -1,0 +1,21 @@
+{
+  "gameVersion": 70,
+  "platform": "android",
+  "architecture": "arm64",
+  "verified": false,
+  "buildFingerprint": null,
+  "offsets": {},
+  "requiredOffsets": [
+    "ServerConnectionUpdate",
+    "MessageManagerInstance",
+    "MessageManagerReceiveMessage",
+    "SendMessage",
+    "CreateMessageByType",
+    "LogicLaserMessageFactory",
+    "GetMessageType",
+    "Destruct",
+    "Encode",
+    "Decode"
+  ],
+  "note": "No v70 offsets have been verified. Do not substitute v64 values."
+}
