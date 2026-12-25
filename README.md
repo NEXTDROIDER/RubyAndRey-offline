@@ -39,3 +39,7 @@ Do not copy old offsets forward or label an older binary as v70.
 ## Safety and scope
 
 This project is for local offline experimentation. It does not provide online matchmaking, server impersonation, account access, or anti-cheat bypass functionality.
+
+## Upstream attribution
+
+This fork retains the upstream GPL-3.0-or-later license. The original project credits Natesworks and Banaanae; player-profile work by kubune; and contributions from the Royale Brawl, libgud and SMP projects. See the source history and LICENSE for applicable notices.
