@@ -1,37 +1,41 @@
-## Repository archived
+# Ruby & Rey Offline
 
-NBS Offline has been made closed source. For updates join [our Discord](https://discord.brawlmods.com) or [our Telegram](https://t.me/nbsoffline).
+Ruby & Rey Offline is the community fork maintained by NEXTDROIDER.
 
-# NBS Offline
+**Target game version:** Brawl Stars v70  
+**Current port status:** groundwork only — v70 runtime compatibility is not yet verified.
 
-An offline client for newer versions of the game. It supports v59 (Android and iOS) and v64 (Android only for now).
+## Project
 
-## Download
+This repository contains an offline-client Frida agent and version-specific native offsets and packet serializers. The existing checked-in implementation targets older game builds (v59/v64 and a partial v65 iOS target). Those offsets and message layouts must not be assumed to work on v70.
 
-v59: [APK](https://brawlmods.natesworks.com/mod?id=nbs) [iPA](https://brawlmods.natesworks.com/mod?id=nbs)
+## Build
 
-Script downloads available in the [releases section](https://github.com/nbs-offline/nbs-offline/releases).
+Install Node.js and dependencies:
 
-## Features
+```sh
+npm install
+```
 
-- Main menu
-- Offline battles
-- Extensive configuration
-- Player profile
-- Changing name
-- Saving thumbnail, name color, favourite brawler and more
-- Random bot names
-- Content creator codes
-- Teams (wip)
-- Starr road (wip)
-- Tutorial
-- Better loading screen
-- Minimal settings
+Build a target for a version that has a complete implementation:
 
-## Credits
+```sh
+npm run build -- --gmv=64 --device=android
+```
 
-- Made by Natesworks and Banaanae
-- Player profile by kubune
-- Map maker and teams structure slightly updated from Royale Brawl
-- Android asset manager by libgud
-- Offline friendly battles from SMP
+The v70 target is intentionally not advertised as buildable yet. See [V70 porting status](V70-PORTING.md).
+
+## v70 compatibility requirements
+
+A real v70 port needs verified version-specific data for each supported platform/ABI:
+- native library build identity and architecture;
+- function and structure offsets;
+- message identifiers and serialization layouts;
+- home-data schema and game resource/config compatibility;
+- device-side smoke tests against the exact v70 build.
+
+Do not copy old offsets forward or label an older binary as v70.
+
+## Safety and scope
+
+This project is for local offline experimentation. It does not provide online matchmaking, server impersonation, account access, or anti-cheat bypass functionality.
